@@ -1,0 +1,27 @@
+
+> employee-management@0.0.0 lint
+> oxlint
+
+
+  ! eslint(no-unused-vars): Catch parameter 'error' is caught but never used.
+    ,-[src/api/employeeApi.ts:83:14]
+ 82 |       throw new Error('Employee not found');
+ 83 |     } catch (error) {
+    :              ^^|^^
+    :                `-- 'error' is declared here
+ 84 |       const found = localCacheEmployees.find(e => e.id === id);
+    `----
+  help: Consider handling this error.
+
+  ! eslint(no-unused-vars): Identifier 'SearchIcon' is imported but never used.
+    ,-[src/components/dumb/EmployeeSearch.tsx:14:13]
+ 13 | import {
+ 14 |   Search as SearchIcon,
+    :             ^^^^^|^^^^
+    :                  `-- 'SearchIcon' is imported here
+ 15 |   Clear as ClearIcon,
+    `----
+  help: Consider removing this import.
+
+Found 2 warnings and 0 errors.
+Finished in 72ms on 29 files with 116 rules using 16 threads.

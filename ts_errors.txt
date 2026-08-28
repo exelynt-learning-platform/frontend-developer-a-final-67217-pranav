@@ -1,0 +1,11 @@
+src/__tests__/EmployeeForm.test.tsx(1,1): error TS6133: 'React' is declared but its value is never read.
+src/__tests__/EmployeeForm.test.tsx(5,10): error TS1484: 'Country' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/__tests__/EmployeeForm.test.tsx(5,19): error TS1484: 'Employee' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/__tests__/EmployeeSearch.test.tsx(1,1): error TS6133: 'React' is declared but its value is never read.
+src/__tests__/employeeSlice.test.ts(14,10): error TS1484: 'Employee' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/__tests__/EmployeeTable.test.tsx(1,1): error TS6133: 'React' is declared but its value is never read.
+src/__tests__/EmployeeTable.test.tsx(5,10): error TS1484: 'Employee' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+src/components/dumb/EmployeeSearch.tsx(14,13): error TS6133: 'SearchIcon' is declared but its value is never read.
+vite.config.ts(8,3): error TS2769: No overload matches this call.
+  The last overload gave the following error.
+    Object literal may only specify known properties, and 'test' does not exist in type 'UserConfigExport'.
